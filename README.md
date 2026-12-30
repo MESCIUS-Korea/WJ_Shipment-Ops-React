@@ -1,6 +1,6 @@
 # 출하 운영센터 | Wijmo React
 
-대용량 거래·출하 조회를 한국어 운영 화면으로 구성한 독립 실행형 데모입니다. 기존 프로젝트에 덮어쓰는 패치가 아닙니다. React 18, Vite, Wijmo 5.20262.60, Node.js HTTP API, SQLite를 사용합니다.
+대용량 거래·출하 조회를 한국어 운영 화면으로 구성한 독립 실행형 데모입니다.React 18, Vite, Wijmo 5.20262.60, Node.js HTTP API, SQLite를 사용합니다.
 
 ## 실행
 
