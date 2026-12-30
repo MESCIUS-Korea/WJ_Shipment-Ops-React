@@ -1,0 +1,38 @@
+{
+  "name": "wijmo-shipment-ops-ko",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs --static",
+    "test": "node --test scripts/api.test.mjs"
+  },
+  "dependencies": {
+    "@mescius/wijmo": "5.20262.60",
+    "@mescius/wijmo.cultures": "5.20262.60",
+    "@mescius/wijmo.styles": "5.20262.60",
+    "@mescius/wijmo.rest": "5.20262.60",
+    "@mescius/wijmo.grid": "5.20262.60",
+    "@mescius/wijmo.grid.filter": "5.20262.60",
+    "@mescius/wijmo.grid.selector": "5.20262.60",
+    "@mescius/wijmo.react.grid": "5.20262.60",
+    "@mescius/wijmo.react.grid.filter": "5.20262.60",
+    "@mescius/wijmo.react.grid.grouppanel": "5.20262.60",
+    "@mescius/wijmo.react.input": "5.20262.60",
+    "@mescius/wijmo.react.chart": "5.20262.60",
+    "@mescius/wijmo.grid.xlsx": "5.20262.60",
+    "@mescius/wijmo.grid.pdf": "5.20262.60",
+    "@mescius/wijmo.pdf": "5.20262.60",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "jszip": "3.10.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
